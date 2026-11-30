@@ -1,4 +1,233 @@
 ﻿tournament_id,starttime,match_id,player_a_id,player_a_name,player_b_id,player_b_name,winner_id,winner_name,loser_id,loser_name,note_time,result_source,discipline,source
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T14:18:15.676Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T14:27:42.371Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T14:29:23.382Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T14:34:00.117Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T14:38:01.592Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,1006292,Jan Thomassen,51736666,Yakup Aliz,2026-11-29T14:41:44.383Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,1006292,Jan Thomassen,51736666,Yakup Aliz,2026-11-29T14:50:05.832Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,1006292,Jan Thomassen,51736666,Yakup Aliz,2026-11-29T14:56:59.074Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739291,1006292,Jan Thomassen,51736666,Yakup Aliz,51736666,Yakup Aliz,1006292,Jan Thomassen,2026-11-29T15:02:08.228Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,1006163,Bjørn Bratteberg,25875517,Christian Hedin,2026-11-29T14:19:24.594Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,1006163,Bjørn Bratteberg,25875517,Christian Hedin,2026-11-29T14:23:20.721Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,25875517,Christian Hedin,1006163,Bjørn Bratteberg,2026-11-29T14:30:43.820Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,1006163,Bjørn Bratteberg,25875517,Christian Hedin,2026-11-29T14:38:37.461Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,1006163,Bjørn Bratteberg,25875517,Christian Hedin,2026-11-29T14:45:04.900Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,25875517,Christian Hedin,1006163,Bjørn Bratteberg,2026-11-29T14:49:56.791Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,25875517,Christian Hedin,1006163,Bjørn Bratteberg,2026-11-29T14:55:34.648Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739303,1006163,Bjørn Bratteberg,25875517,Christian Hedin,1006163,Bjørn Bratteberg,25875517,Christian Hedin,2026-11-29T15:01:09.619Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,51736666,Yakup Aliz,8270907,Christian Söderström,2026-11-29T15:23:44.530Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,8270907,Christian Söderström,51736666,Yakup Aliz,2026-11-29T15:28:23.392Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,51736666,Yakup Aliz,8270907,Christian Söderström,2026-11-29T15:34:31.461Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,8270907,Christian Söderström,51736666,Yakup Aliz,2026-11-29T15:41:13.555Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,8270907,Christian Söderström,51736666,Yakup Aliz,2026-11-29T15:48:11.366Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,8270907,Christian Söderström,51736666,Yakup Aliz,2026-11-29T15:56:29.534Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739315,8270907,Christian Söderström,51736666,Yakup Aliz,8270907,Christian Söderström,51736666,Yakup Aliz,2026-11-29T16:03:26.837Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:19:46.591Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:43:00.307Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:43:00.485Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:43:00.687Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:43:00.952Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,19616722,Lobsang Thupten,17978686,Ibra Alkhader,2026-11-29T14:43:02.822Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:43:04.138Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:44:02.584Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:46:14.293Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739318,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-11-29T14:50:05.384Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:10:51.746Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,2026-11-29T14:15:29.597Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:22:28.406Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:27:03.367Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:31:38.965Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,2026-11-29T14:39:00.625Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:43:55.474Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,2026-11-29T14:48:52.110Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,2026-11-29T14:51:24.528Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739321,44184394,Per Arne Grotthing,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,44184394,Per Arne Grotthing,2026-11-29T14:54:59.631Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:17:19.517Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:20:04.785Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:29:41.166Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:40:18.587Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:48:16.657Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T14:52:15.964Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,2026-11-29T14:58:07.133Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739324,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,43127857,Manabu Sekiguchi,29331970,Arne Pedersen,2026-11-29T15:02:02.589Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T14:21:18.825Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T14:27:00.388Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,1006340,Kjartan Maraas,24897019,Robert Hedin,2026-11-29T14:32:20.425Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,1006340,Kjartan Maraas,24897019,Robert Hedin,2026-11-29T14:40:14.282Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T14:45:15.009Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,1006340,Kjartan Maraas,24897019,Robert Hedin,2026-11-29T14:48:19.235Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T14:51:58.356Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,1006340,Kjartan Maraas,24897019,Robert Hedin,2026-11-29T15:00:09.491Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T15:09:45.124Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739330,24897019,Robert Hedin,1006340,Kjartan Maraas,24897019,Robert Hedin,1006340,Kjartan Maraas,2026-11-29T15:11:41.906Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739333,9924259,Amin Asil,13720633,Håkon Haukebøe,9924259,Amin Asil,13720633,Håkon Haukebøe,2026-11-29T14:17:27.066Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739333,9924259,Amin Asil,13720633,Håkon Haukebøe,9924259,Amin Asil,13720633,Håkon Haukebøe,2026-11-29T14:20:53.276Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739333,9924259,Amin Asil,13720633,Håkon Haukebøe,9924259,Amin Asil,13720633,Håkon Haukebøe,2026-11-29T14:28:58.952Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739333,9924259,Amin Asil,13720633,Håkon Haukebøe,9924259,Amin Asil,13720633,Håkon Haukebøe,2026-11-29T14:33:19.979Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,1566592,Kim Bengtsson,8498578,Riaz Ali,2026-11-29T15:14:25.177Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,8498578,Riaz Ali,1566592,Kim Bengtsson,2026-11-29T15:17:04.723Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,8498578,Riaz Ali,1566592,Kim Bengtsson,2026-11-29T15:23:49.410Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,8498578,Riaz Ali,1566592,Kim Bengtsson,2026-11-29T15:31:34.693Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,8498578,Riaz Ali,1566592,Kim Bengtsson,2026-11-29T15:39:44.477Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,1566592,Kim Bengtsson,8498578,Riaz Ali,2026-11-29T15:46:53.963Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739336,1566592,Kim Bengtsson,8498578,Riaz Ali,8498578,Riaz Ali,1566592,Kim Bengtsson,2026-11-29T15:52:02.013Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1566592,Kim Bengtsson,1006292,Jan Thomassen,2026-11-29T16:05:43.543Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T16:12:22.398Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1566592,Kim Bengtsson,1006292,Jan Thomassen,2026-11-29T16:21:07.965Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T16:29:10.030Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T16:36:42.149Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T16:42:24.721Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1566592,Kim Bengtsson,1006292,Jan Thomassen,2026-11-29T16:48:28.773Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T16:58:20.570Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739339,1006292,Jan Thomassen,1566592,Kim Bengtsson,1006292,Jan Thomassen,1566592,Kim Bengtsson,2026-11-29T17:07:06.385Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T15:26:10.529Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,29331970,Arne Pedersen,25875517,Christian Hedin,2026-11-29T15:32:03.273Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T15:39:06.940Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T15:48:04.672Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T15:53:11.378Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,29331970,Arne Pedersen,25875517,Christian Hedin,2026-11-29T15:59:15.578Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T16:08:27.485Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T16:15:31.876Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739351,25875517,Christian Hedin,29331970,Arne Pedersen,25875517,Christian Hedin,29331970,Arne Pedersen,2026-11-29T16:25:19.070Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T16:15:55.518Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,80088046,Kim Rui,51736666,Yakup Aliz,2026-11-29T16:20:47.024Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T16:27:31.324Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T16:34:13.493Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T16:38:32.874Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,80088046,Kim Rui,51736666,Yakup Aliz,2026-11-29T16:44:00.275Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,80088046,Kim Rui,51736666,Yakup Aliz,2026-11-29T16:48:27.407Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,80088046,Kim Rui,51736666,Yakup Aliz,2026-11-29T16:52:12.997Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T16:57:43.838Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739360,80088046,Kim Rui,51736666,Yakup Aliz,51736666,Yakup Aliz,80088046,Kim Rui,2026-11-29T17:03:52.352Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739363,1006292,Jan Thomassen,13720633,Håkon Haukebøe,1006292,Jan Thomassen,13720633,Håkon Haukebøe,2026-11-29T17:22:00.009Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739363,1006292,Jan Thomassen,13720633,Håkon Haukebøe,1006292,Jan Thomassen,13720633,Håkon Haukebøe,2026-11-29T17:31:17.404Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739363,1006292,Jan Thomassen,13720633,Håkon Haukebøe,1006292,Jan Thomassen,13720633,Håkon Haukebøe,2026-11-29T17:35:45.428Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739363,1006292,Jan Thomassen,13720633,Håkon Haukebøe,1006292,Jan Thomassen,13720633,Håkon Haukebøe,2026-11-29T17:40:39.707Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739363,1006292,Jan Thomassen,13720633,Håkon Haukebøe,1006292,Jan Thomassen,13720633,Håkon Haukebøe,2026-11-29T17:50:08.076Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T16:33:46.946Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T16:37:21.059Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T16:48:12.523Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T16:53:07.586Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,25875517,Christian Hedin,44184394,Per Arne Grotthing,2026-11-29T16:53:09.237Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T17:00:05.954Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,25875517,Christian Hedin,44184394,Per Arne Grotthing,2026-11-29T17:00:06.891Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,25875517,Christian Hedin,44184394,Per Arne Grotthing,2026-11-29T17:03:53.412Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739369,25875517,Christian Hedin,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25875517,Christian Hedin,2026-11-29T17:07:03.118Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:18:31.506Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,8270907,Christian Söderström,17978686,Ibra Alkhader,2026-11-29T16:23:11.840Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,8270907,Christian Söderström,17978686,Ibra Alkhader,2026-11-29T16:27:46.618Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:33:01.158Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:35:16.406Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:39:20.706Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:42:30.807Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:44:34.921Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:47:40.807Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:54:46.038Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739375,8270907,Christian Söderström,17978686,Ibra Alkhader,17978686,Ibra Alkhader,8270907,Christian Söderström,2026-11-29T16:58:34.448Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:13:53.999Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:17:49.471Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:22:14.861Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:31:58.829Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:36:02.732Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,2026-11-29T15:41:13.291Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,2026-11-29T15:45:38.095Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,2026-11-29T15:45:48.219Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739378,1006239,Frank Hjeldnes,43127857,Manabu Sekiguchi,43127857,Manabu Sekiguchi,1006239,Frank Hjeldnes,2026-11-29T15:50:28.434Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T15:43:25.191Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,1006163,Bjørn Bratteberg,24897019,Robert Hedin,2026-11-29T15:46:39.405Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T15:50:19.276Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T15:53:36.338Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,1006163,Bjørn Bratteberg,24897019,Robert Hedin,2026-11-29T15:58:52.685Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T16:02:15.565Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T16:08:29.589Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,1006163,Bjørn Bratteberg,24897019,Robert Hedin,2026-11-29T16:19:37.311Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T16:23:55.540Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739381,1006163,Bjørn Bratteberg,24897019,Robert Hedin,24897019,Robert Hedin,1006163,Bjørn Bratteberg,2026-11-29T16:29:17.002Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739384,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T16:20:33.820Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739384,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T16:24:40.358Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739384,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T16:33:30.258Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739384,9924259,Amin Asil,8498578,Riaz Ali,8498578,Riaz Ali,9924259,Amin Asil,2026-11-29T16:40:54.049Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739384,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T16:47:40.064Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,1006292,Jan Thomassen,2026-11-29T18:11:06.887Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T18:16:34.535Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T18:22:37.319Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T18:27:17.662Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T18:40:22.515Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,1006292,Jan Thomassen,2026-11-29T18:46:13.150Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,1006292,Jan Thomassen,2026-11-29T18:53:33.747Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006239,Frank Hjeldnes,1006292,Jan Thomassen,2026-11-29T19:01:06.685Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T19:05:15.527Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739387,1006292,Jan Thomassen,1006239,Frank Hjeldnes,1006292,Jan Thomassen,1006239,Frank Hjeldnes,2026-11-29T19:12:09.570Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,44184394,Per Arne Grotthing,8498578,Riaz Ali,2026-11-29T17:26:47.981Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,44184394,Per Arne Grotthing,8498578,Riaz Ali,2026-11-29T17:33:40.522Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,8498578,Riaz Ali,44184394,Per Arne Grotthing,2026-11-29T17:39:59.359Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,8498578,Riaz Ali,44184394,Per Arne Grotthing,2026-11-29T17:43:47.389Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,8498578,Riaz Ali,44184394,Per Arne Grotthing,2026-11-29T17:48:43.532Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,8498578,Riaz Ali,44184394,Per Arne Grotthing,2026-11-29T17:54:49.924Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,44184394,Per Arne Grotthing,8498578,Riaz Ali,2026-11-29T17:58:24.861Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,44184394,Per Arne Grotthing,8498578,Riaz Ali,2026-11-29T18:04:45.942Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739393,44184394,Per Arne Grotthing,8498578,Riaz Ali,8498578,Riaz Ali,44184394,Per Arne Grotthing,2026-11-29T18:10:13.049Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T17:31:06.757Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,2026-11-29T17:35:18.870Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T17:40:25.936Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T17:45:19.651Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,2026-11-29T17:48:13.310Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,2026-11-29T17:53:19.960Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T18:01:28.376Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,2026-11-29T18:06:11.565Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T18:11:45.125Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,2026-11-29T18:17:33.697Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739396,51736666,Yakup Aliz,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,51736666,Yakup Aliz,2026-11-29T18:29:23.660Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:21:40.287Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:24:54.153Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,2026-11-29T19:27:49.443Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,2026-11-29T19:32:17.427Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:36:16.106Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,2026-11-29T19:40:21.167Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:46:25.510Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:49:40.131Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:52:21.777Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T19:55:31.094Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T20:00:36.191Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739399,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,17978686,Ibra Alkhader,1006163,Bjørn Bratteberg,2026-11-29T20:03:25.292Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:24:48.817Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:33:02.556Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:38:20.552Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:43:45.060Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:48:27.758Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,2026-11-29T19:54:12.877Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739402,43127857,Manabu Sekiguchi,1006292,Jan Thomassen,1006292,Jan Thomassen,43127857,Manabu Sekiguchi,2026-11-29T19:59:39.909Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739408,9924259,Amin Asil,1006340,Kjartan Maraas,9924259,Amin Asil,1006340,Kjartan Maraas,2026-11-29T19:31:31.401Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739408,9924259,Amin Asil,1006340,Kjartan Maraas,9924259,Amin Asil,1006340,Kjartan Maraas,2026-11-29T19:39:53.339Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739408,9924259,Amin Asil,1006340,Kjartan Maraas,9924259,Amin Asil,1006340,Kjartan Maraas,2026-11-29T19:51:43.162Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739408,9924259,Amin Asil,1006340,Kjartan Maraas,9924259,Amin Asil,1006340,Kjartan Maraas,2026-11-29T20:00:19.359Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:15:26.710Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,17978686,Ibra Alkhader,1006292,Jan Thomassen,2026-11-29T20:20:14.395Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:22:23.384Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,17978686,Ibra Alkhader,1006292,Jan Thomassen,2026-11-29T20:26:48.912Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:30:53.404Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,17978686,Ibra Alkhader,1006292,Jan Thomassen,2026-11-29T20:34:14.563Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:38:54.070Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,17978686,Ibra Alkhader,1006292,Jan Thomassen,2026-11-29T20:42:44.442Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:47:47.574Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739411,17978686,Ibra Alkhader,1006292,Jan Thomassen,1006292,Jan Thomassen,17978686,Ibra Alkhader,2026-11-29T20:52:59.805Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T20:17:12.039Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,2026-11-29T20:25:15.384Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,2026-11-29T20:31:21.052Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,8498578,Riaz Ali,9924259,Amin Asil,2026-11-29T20:37:58.621Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T20:43:39.805Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T20:53:51.751Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739414,8498578,Riaz Ali,9924259,Amin Asil,9924259,Amin Asil,8498578,Riaz Ali,2026-11-29T20:57:45.574Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,9924259,Amin Asil,1006292,Jan Thomassen,2026-11-29T21:10:48.692Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T21:15:26.924Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T21:23:48.412Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,9924259,Amin Asil,1006292,Jan Thomassen,2026-11-29T21:29:33.660Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T21:36:11.740Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T21:42:13.534Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T21:51:54.731Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,9924259,Amin Asil,1006292,Jan Thomassen,2026-11-29T21:53:12.102Z,frame_note,9-Ball,ostkanten
+93621955,2026-11-29T14:00:00Z,93739417,1006292,Jan Thomassen,9924259,Amin Asil,1006292,Jan Thomassen,9924259,Amin Asil,2026-11-29T22:04:51.784Z,frame_note,9-Ball,ostkanten
 93331732,2026-11-22T14:00:00Z,93439402,16476664,Øystein Følling,48159925,Ole-Jakob Rosenvold,48159925,Ole-Jakob Rosenvold,16476664,Øystein Følling,2026-11-22T14:22:45.579Z,frame_note,9-Ball,ostkanten
 93331732,2026-11-22T14:00:00Z,93439402,16476664,Øystein Følling,48159925,Ole-Jakob Rosenvold,16476664,Øystein Følling,48159925,Ole-Jakob Rosenvold,2026-11-22T14:30:29.481Z,frame_note,9-Ball,ostkanten
 93331732,2026-11-22T14:00:00Z,93439402,16476664,Øystein Følling,48159925,Ole-Jakob Rosenvold,16476664,Øystein Følling,48159925,Ole-Jakob Rosenvold,2026-11-22T14:45:49.112Z,frame_note,9-Ball,ostkanten
