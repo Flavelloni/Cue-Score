@@ -1,4 +1,183 @@
 ﻿tournament_id,starttime,match_id,player_a_id,player_a_name,player_b_id,player_b_name,winner_id,winner_name,loser_id,loser_name,note_time,result_source,discipline,source
+93595447,2026-12-19T10:00:00Z,94570759,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,2026-12-19T11:42:19.179Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570759,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,2026-12-19T11:51:58.993Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570759,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,2026-12-19T11:56:31.687Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570759,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,6600268,Kim Soo Garmark,53204752,Julianne Myhren-heyerdahl,2026-12-19T12:07:51.126Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,3682319,Lasse Rognlien,71956222,Raymond Mælen,2026-12-19T10:27:09.779Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,71956222,Raymond Mælen,3682319,Lasse Rognlien,2026-12-19T10:43:16.604Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,3682319,Lasse Rognlien,71956222,Raymond Mælen,2026-12-19T10:56:45.160Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,71956222,Raymond Mælen,3682319,Lasse Rognlien,2026-12-19T11:04:47.357Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,3682319,Lasse Rognlien,71956222,Raymond Mælen,2026-12-19T11:14:47.160Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570762,3682319,Lasse Rognlien,71956222,Raymond Mælen,3682319,Lasse Rognlien,71956222,Raymond Mælen,2026-12-19T11:28:42.310Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570768,16636270,Stian Wium,54197755,Tom erik Lysenstøen,16636270,Stian Wium,54197755,Tom erik Lysenstøen,2026-12-19T10:31:08.334Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570768,16636270,Stian Wium,54197755,Tom erik Lysenstøen,54197755,Tom erik Lysenstøen,16636270,Stian Wium,2026-12-19T10:40:17.871Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570768,16636270,Stian Wium,54197755,Tom erik Lysenstøen,16636270,Stian Wium,54197755,Tom erik Lysenstøen,2026-12-19T10:48:56.763Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570768,16636270,Stian Wium,54197755,Tom erik Lysenstøen,16636270,Stian Wium,54197755,Tom erik Lysenstøen,2026-12-19T11:00:40.845Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570768,16636270,Stian Wium,54197755,Tom erik Lysenstøen,16636270,Stian Wium,54197755,Tom erik Lysenstøen,2026-12-19T11:11:58.451Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570774,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,2026-12-19T10:30:30.478Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570774,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,2026-12-19T10:40:11.010Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570774,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,48159925,Ole-Jakob Rosenvold,20361406,Amir Khan,2026-12-19T10:54:07.449Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570774,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,48159925,Ole-Jakob Rosenvold,20361406,Amir Khan,2026-12-19T11:05:20.166Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570774,20361406,Amir Khan,48159925,Ole-Jakob Rosenvold,48159925,Ole-Jakob Rosenvold,20361406,Amir Khan,2026-12-19T11:15:48.069Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570777,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,2026-12-19T10:31:13.775Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570777,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1006431,Pål Daud Fillipsveen,2026-12-19T10:40:29.664Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570777,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,2026-12-19T10:58:35.186Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570777,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,2026-12-19T11:12:09.116Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570777,1006431,Pål Daud Fillipsveen,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1006431,Pål Daud Fillipsveen,2026-12-19T11:21:37.596Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,72868804,Sander Naas-Mælen,2026-12-19T10:33:13.963Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,2026-12-19T10:43:18.246Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,2026-12-19T10:59:16.221Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,72868804,Sander Naas-Mælen,2026-12-19T11:10:29.141Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,2026-12-19T11:19:34.051Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570780,58087078,Bias Hagen,72868804,Sander Naas-Mælen,72868804,Sander Naas-Mælen,58087078,Bias Hagen,2026-12-19T11:26:58.798Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570783,53204752,Julianne Myhren-heyerdahl,71956222,Raymond Mælen,71956222,Raymond Mælen,53204752,Julianne Myhren-heyerdahl,2026-12-19T12:31:38.486Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570783,53204752,Julianne Myhren-heyerdahl,71956222,Raymond Mælen,71956222,Raymond Mælen,53204752,Julianne Myhren-heyerdahl,2026-12-19T12:46:39.593Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570783,53204752,Julianne Myhren-heyerdahl,71956222,Raymond Mælen,71956222,Raymond Mælen,53204752,Julianne Myhren-heyerdahl,2026-12-19T12:54:17.054Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570783,53204752,Julianne Myhren-heyerdahl,71956222,Raymond Mælen,71956222,Raymond Mælen,53204752,Julianne Myhren-heyerdahl,2026-12-19T13:03:04.046Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570786,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,2026-12-19T12:23:16.108Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570786,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,6600268,Kim Soo Garmark,2026-12-19T12:25:58.504Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570786,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,2026-12-19T12:39:48.831Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570786,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,6600268,Kim Soo Garmark,2026-12-19T12:45:26.273Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570786,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,6600268,Kim Soo Garmark,25743094,Mohamed Salkiny,2026-12-19T12:53:09.295Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570789,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,2026-12-19T11:50:00.946Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570789,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,2026-12-19T11:58:16.222Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570789,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,1272012,Erol Dane Mula,54197755,Tom erik Lysenstøen,2026-12-19T12:10:51.294Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570798,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,2026-12-19T11:49:35.087Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570798,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,2026-12-19T11:53:34.514Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570798,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,2026-12-19T12:00:24.508Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570798,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,16686499,Herman Aleksander Wium,17978686,Ibra Alkhader,2026-12-19T12:05:33.993Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570798,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,17978686,Ibra Alkhader,16686499,Herman Aleksander Wium,2026-12-19T12:11:25.682Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570801,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,2026-12-19T11:42:45.234Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570801,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,2026-12-19T11:49:34.919Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570801,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,72868804,Sander Naas-Mælen,44184394,Per Arne Grotthing,2026-12-19T12:00:16.547Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570801,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,44184394,Per Arne Grotthing,72868804,Sander Naas-Mælen,2026-12-19T12:05:34.229Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570804,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,2026-12-19T11:46:19.606Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570804,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,2026-12-19T11:58:52.365Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570804,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,1024799,Stig Nesvik,1006431,Pål Daud Fillipsveen,2026-12-19T12:11:40.728Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570804,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,2026-12-19T12:26:52.631Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570804,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,1006431,Pål Daud Fillipsveen,1024799,Stig Nesvik,2026-12-19T12:40:10.092Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570807,71956222,Raymond Mælen,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,71956222,Raymond Mælen,2026-12-19T13:14:13.015Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570807,71956222,Raymond Mælen,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,71956222,Raymond Mælen,2026-12-19T13:18:47.622Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570807,71956222,Raymond Mælen,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,71956222,Raymond Mælen,2026-12-19T13:23:13.375Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570807,71956222,Raymond Mælen,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,71956222,Raymond Mælen,2026-12-19T13:30:51.320Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570810,53204752,Julianne Myhren-heyerdahl,3682319,Lasse Rognlien,3682319,Lasse Rognlien,53204752,Julianne Myhren-heyerdahl,2026-12-19T13:46:28.016Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570810,53204752,Julianne Myhren-heyerdahl,3682319,Lasse Rognlien,3682319,Lasse Rognlien,53204752,Julianne Myhren-heyerdahl,2026-12-19T14:00:01.029Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570810,53204752,Julianne Myhren-heyerdahl,3682319,Lasse Rognlien,3682319,Lasse Rognlien,53204752,Julianne Myhren-heyerdahl,2026-12-19T14:05:37.512Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570810,53204752,Julianne Myhren-heyerdahl,3682319,Lasse Rognlien,3682319,Lasse Rognlien,53204752,Julianne Myhren-heyerdahl,2026-12-19T14:22:08.424Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570813,1272012,Erol Dane Mula,16636270,Stian Wium,1272012,Erol Dane Mula,16636270,Stian Wium,2026-12-19T12:29:54.044Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570813,1272012,Erol Dane Mula,16636270,Stian Wium,16636270,Stian Wium,1272012,Erol Dane Mula,2026-12-19T12:39:23.505Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570813,1272012,Erol Dane Mula,16636270,Stian Wium,1272012,Erol Dane Mula,16636270,Stian Wium,2026-12-19T12:48:43.716Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570813,1272012,Erol Dane Mula,16636270,Stian Wium,1272012,Erol Dane Mula,16636270,Stian Wium,2026-12-19T12:58:32.146Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570813,1272012,Erol Dane Mula,16636270,Stian Wium,1272012,Erol Dane Mula,16636270,Stian Wium,2026-12-19T13:08:29.636Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570819,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,16686499,Herman Aleksander Wium,48159925,Ole-Jakob Rosenvold,2026-12-19T13:04:18.968Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570819,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,2026-12-19T13:19:05.131Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570819,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,2026-12-19T13:31:48.146Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570819,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,2026-12-19T13:42:31.526Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570819,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,48159925,Ole-Jakob Rosenvold,16686499,Herman Aleksander Wium,2026-12-19T13:53:29.767Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570825,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,2026-12-19T13:19:59.958Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570825,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,2026-12-19T13:26:51.376Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570825,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,2026-12-19T13:37:08.998Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570825,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,72868804,Sander Naas-Mælen,1024799,Stig Nesvik,2026-12-19T13:48:53.604Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,58087078,Bias Hagen,44184394,Per Arne Grotthing,2026-12-19T12:31:20.557Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,44184394,Per Arne Grotthing,58087078,Bias Hagen,2026-12-19T12:41:43.879Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,58087078,Bias Hagen,44184394,Per Arne Grotthing,2026-12-19T12:51:43.442Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,44184394,Per Arne Grotthing,58087078,Bias Hagen,2026-12-19T13:01:14.450Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,44184394,Per Arne Grotthing,58087078,Bias Hagen,2026-12-19T13:06:09.119Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570828,44184394,Per Arne Grotthing,58087078,Bias Hagen,44184394,Per Arne Grotthing,58087078,Bias Hagen,2026-12-19T13:12:01.521Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570831,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,3682319,Lasse Rognlien,25743094,Mohamed Salkiny,2026-12-19T14:34:14.993Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570831,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,2026-12-19T14:48:43.929Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570831,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,2026-12-19T14:53:24.349Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570831,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,2026-12-19T15:00:42.789Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570831,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,25743094,Mohamed Salkiny,3682319,Lasse Rognlien,2026-12-19T15:07:22.844Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570834,71956222,Raymond Mælen,6600268,Kim Soo Garmark,71956222,Raymond Mælen,6600268,Kim Soo Garmark,2026-12-19T13:57:39.082Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570834,71956222,Raymond Mælen,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,71956222,Raymond Mælen,2026-12-19T14:01:42.802Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570834,71956222,Raymond Mælen,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,71956222,Raymond Mælen,2026-12-19T14:07:31.117Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570834,71956222,Raymond Mælen,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,71956222,Raymond Mælen,2026-12-19T14:13:58.333Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570834,71956222,Raymond Mælen,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,71956222,Raymond Mælen,2026-12-19T14:18:59.076Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570837,16686499,Herman Aleksander Wium,20361406,Amir Khan,20361406,Amir Khan,16686499,Herman Aleksander Wium,2026-12-19T13:22:02.066Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570837,16686499,Herman Aleksander Wium,20361406,Amir Khan,20361406,Amir Khan,16686499,Herman Aleksander Wium,2026-12-19T13:28:13.336Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570840,48159925,Ole-Jakob Rosenvold,17978686,Ibra Alkhader,17978686,Ibra Alkhader,48159925,Ole-Jakob Rosenvold,2026-12-19T13:29:57.361Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570840,48159925,Ole-Jakob Rosenvold,17978686,Ibra Alkhader,48159925,Ole-Jakob Rosenvold,17978686,Ibra Alkhader,2026-12-19T13:34:23.837Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570840,48159925,Ole-Jakob Rosenvold,17978686,Ibra Alkhader,17978686,Ibra Alkhader,48159925,Ole-Jakob Rosenvold,2026-12-19T13:37:26.770Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570840,48159925,Ole-Jakob Rosenvold,17978686,Ibra Alkhader,17978686,Ibra Alkhader,48159925,Ole-Jakob Rosenvold,2026-12-19T13:41:30.588Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,1024799,Stig Nesvik,58087078,Bias Hagen,2026-12-19T14:05:14.527Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,58087078,Bias Hagen,1024799,Stig Nesvik,2026-12-19T14:18:45.714Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,1024799,Stig Nesvik,58087078,Bias Hagen,2026-12-19T14:34:24.977Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,58087078,Bias Hagen,1024799,Stig Nesvik,2026-12-19T14:42:56.683Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,1024799,Stig Nesvik,58087078,Bias Hagen,2026-12-19T14:55:31.062Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,58087078,Bias Hagen,1024799,Stig Nesvik,2026-12-19T15:03:37.636Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570843,1024799,Stig Nesvik,58087078,Bias Hagen,1024799,Stig Nesvik,58087078,Bias Hagen,2026-12-19T15:12:54.139Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570846,72868804,Sander Naas-Mælen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,72868804,Sander Naas-Mælen,2026-12-19T12:51:09.814Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570846,72868804,Sander Naas-Mælen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,72868804,Sander Naas-Mælen,2026-12-19T12:57:41.217Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570846,72868804,Sander Naas-Mælen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,72868804,Sander Naas-Mælen,2026-12-19T13:05:23.204Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570846,72868804,Sander Naas-Mælen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,72868804,Sander Naas-Mælen,2026-12-19T13:11:09.783Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570849,3682319,Lasse Rognlien,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,3682319,Lasse Rognlien,2026-12-19T13:06:38.612Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570849,3682319,Lasse Rognlien,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,3682319,Lasse Rognlien,2026-12-19T13:17:03.861Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570849,3682319,Lasse Rognlien,6600268,Kim Soo Garmark,6600268,Kim Soo Garmark,3682319,Lasse Rognlien,2026-12-19T13:24:06.128Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570852,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,2026-12-19T10:31:55.576Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570852,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,2026-12-19T10:42:15.542Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570852,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,2026-12-19T10:48:03.559Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570852,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,25743094,Mohamed Salkiny,53204752,Julianne Myhren-heyerdahl,2026-12-19T10:54:38.511Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570855,20361406,Amir Khan,17978686,Ibra Alkhader,17978686,Ibra Alkhader,20361406,Amir Khan,2026-12-19T12:52:00.776Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570861,58087078,Bias Hagen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,58087078,Bias Hagen,2026-12-19T13:30:29.966Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570861,58087078,Bias Hagen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,58087078,Bias Hagen,2026-12-19T13:34:50.021Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570861,58087078,Bias Hagen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,58087078,Bias Hagen,2026-12-19T13:45:15.094Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570861,58087078,Bias Hagen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,58087078,Bias Hagen,2026-12-19T13:50:46.812Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570864,1024799,Stig Nesvik,44184394,Per Arne Grotthing,1024799,Stig Nesvik,44184394,Per Arne Grotthing,2026-12-19T15:27:45.752Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570864,1024799,Stig Nesvik,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1024799,Stig Nesvik,2026-12-19T15:32:02.279Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570864,1024799,Stig Nesvik,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1024799,Stig Nesvik,2026-12-19T15:39:45.978Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570864,1024799,Stig Nesvik,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1024799,Stig Nesvik,2026-12-19T15:46:33.354Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570864,1024799,Stig Nesvik,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,1024799,Stig Nesvik,2026-12-19T15:53:15.496Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,2026-12-19T16:02:49.999Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,2026-12-19T16:11:01.764Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,2026-12-19T16:18:33.580Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,2026-12-19T16:26:58.786Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,2026-12-19T16:33:20.715Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,2026-12-19T16:49:26.794Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,2026-12-19T16:55:19.554Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,2026-12-19T17:01:59.429Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570867,6600268,Kim Soo Garmark,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,6600268,Kim Soo Garmark,2026-12-19T17:14:23.659Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,2026-12-19T16:02:09.083Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,2026-12-19T16:07:45.188Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,2026-12-19T16:16:11.109Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,2026-12-19T16:26:42.357Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,2026-12-19T16:37:02.571Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,2026-12-19T16:46:07.366Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570870,48159925,Ole-Jakob Rosenvold,1272012,Erol Dane Mula,1272012,Erol Dane Mula,48159925,Ole-Jakob Rosenvold,2026-12-19T16:52:42.139Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570873,17978686,Ibra Alkhader,16636270,Stian Wium,17978686,Ibra Alkhader,16636270,Stian Wium,2026-12-19T16:07:14.222Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570873,17978686,Ibra Alkhader,16636270,Stian Wium,17978686,Ibra Alkhader,16636270,Stian Wium,2026-12-19T16:11:56.031Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570873,17978686,Ibra Alkhader,16636270,Stian Wium,17978686,Ibra Alkhader,16636270,Stian Wium,2026-12-19T16:15:26.575Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,2026-12-19T16:13:30.539Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,2026-12-19T16:21:41.897Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,2026-12-19T16:27:23.934Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,2026-12-19T16:31:32.643Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,2026-12-19T16:38:10.354Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570876,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,25743094,Mohamed Salkiny,44184394,Per Arne Grotthing,2026-12-19T16:41:42.910Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,2026-12-19T17:21:52.445Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,2026-12-19T17:27:00.446Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,2026-12-19T17:36:19.825Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,2026-12-19T17:44:23.570Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,2026-12-19T17:59:48.451Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,2026-12-19T18:04:36.089Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,2026-12-19T18:14:16.640Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570879,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,1006431,Pål Daud Fillipsveen,1272012,Erol Dane Mula,2026-12-19T18:22:03.257Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,2026-12-19T17:24:50.813Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,2026-12-19T17:30:35.106Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,2026-12-19T17:43:33.115Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,2026-12-19T17:50:51.628Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,2026-12-19T17:59:23.138Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,2026-12-19T18:08:45.821Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,2026-12-19T18:14:33.680Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570882,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,17978686,Ibra Alkhader,25743094,Mohamed Salkiny,2026-12-19T18:18:40.374Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,2026-12-19T18:49:25.479Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,2026-12-19T18:56:55.420Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,2026-12-19T19:03:46.326Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-19T19:06:53.215Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-19T19:13:31.986Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-19T19:22:46.837Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,2026-12-19T19:32:19.206Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-19T19:37:07.671Z,frame_note,8-Ball,obk
+93595447,2026-12-19T10:00:00Z,94570885,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-19T19:44:24.438Z,frame_note,8-Ball,obk
 93452986,2026-12-16T17:00:00Z,94455493,1093760,Mindaugas Jomantas,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1093760,Mindaugas Jomantas,2026-12-16T17:10:04.991Z,frame_note,9-Ball,obk
 93452986,2026-12-16T17:00:00Z,94455493,1093760,Mindaugas Jomantas,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1093760,Mindaugas Jomantas,2026-12-16T17:16:00.316Z,frame_note,9-Ball,obk
 93452986,2026-12-16T17:00:00Z,94455493,1093760,Mindaugas Jomantas,1006431,Pål Daud Fillipsveen,1093760,Mindaugas Jomantas,1006431,Pål Daud Fillipsveen,2026-12-16T17:21:01.826Z,frame_note,9-Ball,obk
