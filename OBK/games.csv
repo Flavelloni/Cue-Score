@@ -1,4 +1,45 @@
 ﻿tournament_id,starttime,match_id,player_a_id,player_a_name,player_b_id,player_b_name,winner_id,winner_name,loser_id,loser_name,note_time,result_source,discipline,source
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T17:10:11.672Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T17:13:34.196Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T17:15:34.484Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,2026-12-30T17:22:39.175Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T17:28:59.112Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922440,19616722,Lobsang Thupten,17978686,Ibra Alkhader,19616722,Lobsang Thupten,17978686,Ibra Alkhader,2026-12-30T17:34:51.263Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922443,1006292,Jan Thomassen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1006292,Jan Thomassen,2026-12-30T17:15:26.304Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922443,1006292,Jan Thomassen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1006292,Jan Thomassen,2026-12-30T17:21:25.900Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922443,1006292,Jan Thomassen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1006292,Jan Thomassen,2026-12-30T17:30:17.978Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922443,1006292,Jan Thomassen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1006292,Jan Thomassen,2026-12-30T17:40:34.896Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922443,1006292,Jan Thomassen,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,1006292,Jan Thomassen,2026-12-30T17:53:33.356Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922449,63113578,Håkon Kristiansen,19616722,Lobsang Thupten,19616722,Lobsang Thupten,63113578,Håkon Kristiansen,2026-12-30T17:49:08.719Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922449,63113578,Håkon Kristiansen,19616722,Lobsang Thupten,19616722,Lobsang Thupten,63113578,Håkon Kristiansen,2026-12-30T18:03:58.191Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922449,63113578,Håkon Kristiansen,19616722,Lobsang Thupten,19616722,Lobsang Thupten,63113578,Håkon Kristiansen,2026-12-30T18:17:13.481Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922452,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,2026-12-30T18:06:57.103Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922452,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,2026-12-30T18:14:08.569Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922452,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,2026-12-30T18:19:11.255Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922452,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,2026-12-30T18:26:33.997Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922452,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,1006431,Pål Daud Fillipsveen,53060527,Mazen AlAli,2026-12-30T18:31:53.397Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922461,17978686,Ibra Alkhader,53060527,Mazen AlAli,17978686,Ibra Alkhader,53060527,Mazen AlAli,2026-12-30T18:36:35.994Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922461,17978686,Ibra Alkhader,53060527,Mazen AlAli,17978686,Ibra Alkhader,53060527,Mazen AlAli,2026-12-30T18:40:18.675Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922461,17978686,Ibra Alkhader,53060527,Mazen AlAli,17978686,Ibra Alkhader,53060527,Mazen AlAli,2026-12-30T18:45:03.534Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922461,17978686,Ibra Alkhader,53060527,Mazen AlAli,17978686,Ibra Alkhader,53060527,Mazen AlAli,2026-12-30T18:51:03.175Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922461,17978686,Ibra Alkhader,53060527,Mazen AlAli,17978686,Ibra Alkhader,53060527,Mazen AlAli,2026-12-30T18:55:21.761Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922464,1006292,Jan Thomassen,63113578,Håkon Kristiansen,63113578,Håkon Kristiansen,1006292,Jan Thomassen,2026-12-30T18:41:30.769Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922464,1006292,Jan Thomassen,63113578,Håkon Kristiansen,1006292,Jan Thomassen,63113578,Håkon Kristiansen,2026-12-30T18:50:31.801Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922464,1006292,Jan Thomassen,63113578,Håkon Kristiansen,63113578,Håkon Kristiansen,1006292,Jan Thomassen,2026-12-30T19:06:23.394Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922467,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T19:15:26.540Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922467,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T19:15:26.681Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922467,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T19:23:10.741Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922467,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T19:29:39.867Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922467,19616722,Lobsang Thupten,17978686,Ibra Alkhader,17978686,Ibra Alkhader,19616722,Lobsang Thupten,2026-12-30T19:36:23.350Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922470,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,63113578,Håkon Kristiansen,1006431,Pål Daud Fillipsveen,2026-12-30T19:22:58.393Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922470,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,2026-12-30T19:36:45.818Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922470,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,2026-12-30T19:46:53.294Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922470,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,2026-12-30T19:57:25.193Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922470,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,1006431,Pål Daud Fillipsveen,63113578,Håkon Kristiansen,2026-12-30T20:08:39.668Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922473,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-30T20:21:13.934Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922473,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,2026-12-30T20:26:20.399Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922473,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-30T20:30:49.060Z,frame_note,8-Ball,obk
+94903690,2026-12-30T17:00:00Z,94922473,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,17978686,Ibra Alkhader,1006431,Pål Daud Fillipsveen,2026-12-30T20:38:58.818Z,frame_note,8-Ball,obk
 94846837,2026-12-27T17:00:00Z,94847638,94847566,Ibra - Ida,94847623,Tomas G - Bernadette,94847566,Ibra - Ida,94847623,Tomas G - Bernadette,2026-12-27T17:34:03.910Z,frame_note,9-Ball,obk
 94846837,2026-12-27T17:00:00Z,94847638,94847566,Ibra - Ida,94847623,Tomas G - Bernadette,94847566,Ibra - Ida,94847623,Tomas G - Bernadette,2026-12-27T17:37:16.410Z,frame_note,9-Ball,obk
 94846837,2026-12-27T17:00:00Z,94847662,94847578,Erol - Tommy,94847566,Ibra - Ida,94847566,Ibra - Ida,94847578,Erol - Tommy,,match_score,9-Ball,obk
